@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let str = "Quý, Nam, Lan, Hùng, Nam";
+      let students = str.split(", ");
+      console.log("Mảng :", students);
+      students.reverse();
+      if (students.includes("Lan")) {
+        console.log("Tên Lan tồn tại trong mảng");
+      } else {
+        console.log("Tên Lan không tồn tại trong mảng");
+      }
+      let indexNam = students.indexOf("Nam");
+      console.log("Vị trí đầu tiên của Nam là:", indexNam);
+    </script>
+  </body>
+</html>

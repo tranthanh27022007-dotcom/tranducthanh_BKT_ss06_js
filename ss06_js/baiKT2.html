@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let prices = [100, 200, 300, 400];
+      console.log("Giá trị từng phần tử (for...of):");
+      for (let price of prices) {
+        console.log(price);
+      }
+      console.log("Vị trí index của từng phần tử (for...in):");
+      for (let index in prices) {
+        console.log(index);
+      }
+      let sumEvenIndex = 0;
+      for (let i = 0; i < prices.length; i++) {
+        if (i % 2 === 0) {
+          sumEvenIndex += prices[i];
+        }
+      }
+      console.log("Tổng các phần tử ở index chẵn:", sumEvenIndex);
+    </script>
+  </body>
+</html>
